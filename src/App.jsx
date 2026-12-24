@@ -1,7 +1,6 @@
 import { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import profileImage from "./assets/profile.jpeg";
-import aboutImage from "./assets/about.jpg";
+import profileImage from "./assets/profile.jpg";
 import safetyImage from "./assets/helmet.jpeg";
 import netflixImage from "./assets/netflixclone.png";
 import agentImage from "./assets/autoapply.png";
@@ -447,7 +446,7 @@ function App() {
               <img
                 src={profileImage}
                 alt="Rajan - Aspiring Software Engineer"
-                className="h-full w-full object-cover object-[50%_0%]"
+                className="h-full w-full object-cover object-center"
                 onError={(e) => {
                   e.currentTarget.style.display = "none";
                   e.currentTarget.nextSibling.style.display = "grid";
@@ -472,39 +471,13 @@ function App() {
 
         <section
           id="about"
-          className="section-shell grid items-center gap-14 py-24 md:grid-cols-2"
+          className="section-shell py-24"
         >
-          <motion.div
-            initial={{ opacity: 0, x: -25 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true }}
-            className="relative mx-auto w-full max-w-[420px]"
-          >
-            <div className="absolute -left-4 -top-4 h-full w-full rounded-3xl border-2 border-orange-200" />
-            <div className="relative aspect-[4/4.5] overflow-hidden rounded-3xl bg-orange-50">
-              <img
-                src={aboutImage}
-                alt="Rajan"
-                className="h-full w-full object-cover"
-                onError={(e) => {
-                  e.currentTarget.style.display = "none";
-                }}
-              />
-            </div>
-            <div className="absolute -bottom-5 -right-4 rounded-xl border border-gray-100 bg-white px-5 py-4 shadow-lg">
-              <p className="text-sm font-extrabold text-ink">
-                Software Engineer
-              </p>
-              <p className="mt-1 text-xs text-muted">
-                Java & Full-Stack Development
-              </p>
-            </div>
-          </motion.div>
-
           <motion.div
             initial={{ opacity: 0, x: 25 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
+            className="mx-auto max-w-3xl"
           >
             <p className="mb-3 text-xs font-bold uppercase tracking-[.22em] text-accent">
               A LITTLE ABOUT ME
